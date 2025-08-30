@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|c:\\users\\gabri\\onedrive\\documentos\\programacao\\c#\\dio\\sistemadeestacionamento\\models\\estacionamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|solutionrelative:models\\estacionamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|c:\\users\\gabri\\onedrive\\documentos\\programacao\\c#\\dio\\sistemadeestacionamento\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|c:\\users\\gabri\\onedrive\\documentos\\programacao\\c#\\dio\\sistemadeestacionamento\\sistemadeestacionamento.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|solutionrelative:sistemadeestacionamento.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|c:\\users\\gabri\\onedrive\\documentos\\programacao\\c#\\dio\\sistemadeestacionamento\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|solutionrelative:.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|c:\\users\\gabri\\onedrive\\documentos\\programacao\\c#\\dio\\sistemadeestacionamento\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BA2F4F26-63E6-4ABF-AA8E-1589BA111EF0}|SistemaDeEstacionamento.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Estacionamento.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\Models\\Estacionamento.cs",
+              "RelativeDocumentMoniker": "Models\\Estacionamento.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\Models\\Estacionamento.cs",
+              "RelativeToolTip": "Models\\Estacionamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:38:46.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": ".gitignore",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\.gitignore",
+              "RelativeDocumentMoniker": ".gitignore",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\.gitignore",
+              "RelativeToolTip": ".gitignore",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-30T14:36:49.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-30T14:36:28.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SistemaDeEstacionamento",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\SistemaDeEstacionamento.csproj",
+              "RelativeDocumentMoniker": "SistemaDeEstacionamento.csproj",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\SistemaDeEstacionamento.csproj",
+              "RelativeToolTip": "SistemaDeEstacionamento.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-30T14:36:17.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\gabri\\OneDrive\\Documentos\\Programacao\\C#\\dio\\SistemaDeEstacionamento\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-30T14:34:37.116Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
